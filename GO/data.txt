@@ -1,0 +1,3 @@
+SETADD apple
+SETADD banana
+SETADD cherry
